@@ -1,33 +1,5 @@
 [
   {
-    "id": "sevilla_2026_932_perdido",
-    "referencia": "2026/932",
-    "nombre": "Ref: 2026/932",
-    "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-11-24",
-    "observaciones": "PERRO MESTIZO MACHO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/979321d1cac1f46b21fe5bcbc3bc9c99_min.png",
-    "estado": "perdido"
-  },
-  {
-    "id": "sevilla_2026_922_perdido",
-    "referencia": "2026/922",
-    "nombre": "Ref: 2026/922",
-    "especie": "Perro",
-    "raza": "Podenco",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-11-19",
-    "observaciones": "PERRO MACHO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/9f1b2c9c0454585bdd0ad12e9c0cf4ef_min.png",
-    "estado": "perdido"
-  },
-  {
     "id": "sevilla_2026_836_perdido",
     "referencia": "2026/836",
     "nombre": "Animal 2026/836",
@@ -1036,6 +1008,20 @@
     "estado": "adoptable"
   },
   {
+    "id": "sevilla_2026_922_adoptado",
+    "referencia": "2026/922",
+    "nombre": "Ref: 2026/922",
+    "especie": "Perro",
+    "raza": "Podenco",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-11-30",
+    "observaciones": "PERRO MACHO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/9f1b2c9c0454585bdd0ad12e9c0cf4ef_min.png",
+    "estado": "adoptado"
+  },
+  {
     "id": "sevilla_2026_912_adoptado",
     "referencia": "2026/912",
     "nombre": "Ref: 2026/912",
@@ -1092,20 +1078,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_828_adoptado",
-    "referencia": "2026/828",
-    "nombre": "Ref: 2026/828",
-    "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-11-18",
-    "observaciones": "PERRO MACHO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/75ccb49a5fcb1d207a898aecf1679e17_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_732_adoptado",
     "referencia": "2026/732",
     "nombre": "Animal 2026/732",
@@ -1117,6 +1089,20 @@
     "fecha": "2026-11-18",
     "observaciones": "",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/3ab345127bd8392a64e294a406223f69_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_828_adoptado",
+    "referencia": "2026/828",
+    "nombre": "Ref: 2026/828",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-11-18",
+    "observaciones": "PERRO MACHO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/75ccb49a5fcb1d207a898aecf1679e17_min.png",
     "estado": "adoptado"
   },
   {
