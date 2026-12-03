@@ -1,5 +1,33 @@
 [
   {
+    "id": "sevilla_2026_969_perdido",
+    "referencia": "2026/969",
+    "nombre": "Ref: 2026/969",
+    "especie": "Perro",
+    "raza": "Pastor Belga Malinois",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-12-03",
+    "observaciones": "PERRO MACHO",
+    "fotoUrl": "",
+    "estado": "perdido"
+  },
+  {
+    "id": "sevilla_2026_968_perdido",
+    "referencia": "2026/968",
+    "nombre": "Ref: 2026/968",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "sexo": "Hembra",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-12-03",
+    "observaciones": "PERRO HEMBRA CRUZADO DE PASTOR ALEMAN",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/e631f207c900120bed97101ed08176b3_min.png",
+    "estado": "perdido"
+  },
+  {
     "id": "sevilla_2026_836_perdido",
     "referencia": "2026/836",
     "nombre": "Animal 2026/836",
@@ -3010,20 +3038,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_456_adoptado",
-    "referencia": "2026/456",
-    "nombre": "Ref: 2026/456",
-    "especie": "Perro",
-    "raza": "Pincher",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-06-26",
-    "observaciones": "PERRO HEMBRA MESTIZO PINCHER",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/90fcf6aad958e0db572ea34cc7513db7_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_443_adoptado",
     "referencia": "2026/443",
     "nombre": "Ref: 2026/443",
@@ -3038,31 +3052,17 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_438_adoptado",
-    "referencia": "2026/438",
-    "nombre": "Ref: 2026/438",
+    "id": "sevilla_2026_456_adoptado",
+    "referencia": "2026/456",
+    "nombre": "Ref: 2026/456",
     "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Macho",
+    "raza": "Pincher",
+    "sexo": "Hembra",
     "color": "",
     "chip": "",
-    "fecha": "2026-06-22",
-    "observaciones": "Edad: 3 AÑOS | PERRO MACHO MESTIZO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/a5cf9bd5e9b710edcbe7519c02a85b13_min.png",
-    "estado": "adoptado"
-  },
-  {
-    "id": "sevilla_2025_9_adoptado",
-    "referencia": "2025/9",
-    "nombre": "Animal 2025/9",
-    "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-06-22",
-    "observaciones": "",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/a991a7b91579641c40e00505b9501213_min.png",
+    "fecha": "2026-06-26",
+    "observaciones": "PERRO HEMBRA MESTIZO PINCHER",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/90fcf6aad958e0db572ea34cc7513db7_min.png",
     "estado": "adoptado"
   },
   {
@@ -3080,6 +3080,20 @@
     "estado": "adoptado"
   },
   {
+    "id": "sevilla_2025_9_adoptado",
+    "referencia": "2025/9",
+    "nombre": "Animal 2025/9",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-06-22",
+    "observaciones": "",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/a991a7b91579641c40e00505b9501213_min.png",
+    "estado": "adoptado"
+  },
+  {
     "id": "sevilla_2025_10_adoptado",
     "referencia": "2025/10",
     "nombre": "Animal 2025/10",
@@ -3091,6 +3105,20 @@
     "fecha": "2026-06-22",
     "observaciones": "",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/d3436652ea152e36ed158642b878abaa_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_438_adoptado",
+    "referencia": "2026/438",
+    "nombre": "Ref: 2026/438",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-06-22",
+    "observaciones": "Edad: 3 AÑOS | PERRO MACHO MESTIZO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/a5cf9bd5e9b710edcbe7519c02a85b13_min.png",
     "estado": "adoptado"
   },
   {
@@ -3108,20 +3136,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_441_adoptado",
-    "referencia": "2026/441",
-    "nombre": "Ref: 2026/441",
-    "especie": "Perro",
-    "raza": "Cruzado",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-06-18",
-    "observaciones": "PERRO HEMBRA",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/790d559c8800234517eccabf9f9de6bb_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_10_adoptado",
     "referencia": "2026/10",
     "nombre": "Ref: 2026/10",
@@ -3136,17 +3150,31 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2025_3585_adoptado",
-    "referencia": "2025/3585",
-    "nombre": "Ref: 2025/3585",
+    "id": "sevilla_2026_441_adoptado",
+    "referencia": "2026/441",
+    "nombre": "Ref: 2026/441",
     "especie": "Perro",
-    "raza": "Bulldog Frances",
-    "sexo": "Macho",
+    "raza": "Cruzado",
+    "sexo": "Hembra",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-06-18",
+    "observaciones": "PERRO HEMBRA",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/790d559c8800234517eccabf9f9de6bb_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_420_adoptado",
+    "referencia": "2026/420",
+    "nombre": "Ref: 2026/420",
+    "especie": "Otro",
+    "raza": "Cerdo",
+    "sexo": "Desconocido",
     "color": "",
     "chip": "",
     "fecha": "2026-06-15",
-    "observaciones": "EQUIPO DE RESCATE ANIMAL DEL AYUNTAMIENTO AUXILIA ANIMAL. NO DISPONE DE CHIP",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/896330be6d9b45ce12fbc4f692a8be65_min.png",
+    "observaciones": "CERDO MINIPIG 1 ( SON DOS)",
+    "fotoUrl": "",
     "estado": "adoptado"
   },
   {
@@ -3164,17 +3192,17 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_420_adoptado",
-    "referencia": "2026/420",
-    "nombre": "Ref: 2026/420",
-    "especie": "Otro",
-    "raza": "Cerdo",
-    "sexo": "Desconocido",
+    "id": "sevilla_2025_3585_adoptado",
+    "referencia": "2025/3585",
+    "nombre": "Ref: 2025/3585",
+    "especie": "Perro",
+    "raza": "Bulldog Frances",
+    "sexo": "Macho",
     "color": "",
     "chip": "",
     "fecha": "2026-06-15",
-    "observaciones": "CERDO MINIPIG 1 ( SON DOS)",
-    "fotoUrl": "",
+    "observaciones": "EQUIPO DE RESCATE ANIMAL DEL AYUNTAMIENTO AUXILIA ANIMAL. NO DISPONE DE CHIP",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/896330be6d9b45ce12fbc4f692a8be65_min.png",
     "estado": "adoptado"
   },
   {
@@ -3234,20 +3262,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2022_3950_adoptado",
-    "referencia": "2022/3950",
-    "nombre": "Animal 2022/3950",
-    "especie": "Perro",
-    "raza": "Cruzado",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-06-05",
-    "observaciones": "",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/9816bd5691e48a8ed4481aa88005658a_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2022_3952_adoptado",
     "referencia": "2022/3952",
     "nombre": "Animal 2022/3952",
@@ -3262,45 +3276,17 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_410_adoptado",
-    "referencia": "2026/410",
-    "nombre": "Ref: 2026/410",
+    "id": "sevilla_2022_3950_adoptado",
+    "referencia": "2022/3950",
+    "nombre": "Animal 2022/3950",
     "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Desconocido",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-06-03",
-    "observaciones": "PERRO MESTIZO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/ea1d0253497bb048cb9651f78357e224_min.png",
-    "estado": "adoptado"
-  },
-  {
-    "id": "sevilla_2026_409_adoptado",
-    "referencia": "2026/409",
-    "nombre": "Ref: 2026/409",
-    "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-06-03",
-    "observaciones": "PERRO MESTIZO HEMBRA",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/ebf1ff4ef78dad7a9ea05bd9c43e274e_min.png",
-    "estado": "adoptado"
-  },
-  {
-    "id": "sevilla_2026_402_adoptado",
-    "referencia": "2026/402",
-    "nombre": "Ref: 2026/402",
-    "especie": "Perro",
-    "raza": "Mestizo",
+    "raza": "Cruzado",
     "sexo": "Macho",
     "color": "",
     "chip": "",
-    "fecha": "2026-06-03",
-    "observaciones": "PERRO MACHO MESTIZO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/e980e1d2467607804d0841e099568122_min.png",
+    "fecha": "2026-06-05",
+    "observaciones": "",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/9816bd5691e48a8ed4481aa88005658a_min.png",
     "estado": "adoptado"
   }
 ]
