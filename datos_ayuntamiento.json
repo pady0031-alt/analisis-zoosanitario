@@ -1162,20 +1162,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_732_adoptado",
-    "referencia": "2026/732",
-    "nombre": "Animal 2026/732",
-    "especie": "Perro",
-    "raza": "Pastor Aleman",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-11-18",
-    "observaciones": "",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/3ab345127bd8392a64e294a406223f69_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_828_adoptado",
     "referencia": "2026/828",
     "nombre": "Ref: 2026/828",
@@ -1187,6 +1173,20 @@
     "fecha": "2026-11-18",
     "observaciones": "PERRO MACHO",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/75ccb49a5fcb1d207a898aecf1679e17_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_732_adoptado",
+    "referencia": "2026/732",
+    "nombre": "Animal 2026/732",
+    "especie": "Perro",
+    "raza": "Pastor Aleman",
+    "sexo": "Hembra",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-11-18",
+    "observaciones": "",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/3ab345127bd8392a64e294a406223f69_min.png",
     "estado": "adoptado"
   },
   {
@@ -1246,20 +1246,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_819_adoptado",
-    "referencia": "2026/819",
-    "nombre": "Ref: 2026/819",
-    "especie": "Perro",
-    "raza": "American Bully",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-11-06",
-    "observaciones": "PERRO MACHO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/74d5ce4367c45489cefaf60bd545fa80_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_890_adoptado",
     "referencia": "2026/890",
     "nombre": "Ref: 2026/890",
@@ -1288,17 +1274,17 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_835_adoptado",
-    "referencia": "2026/835",
-    "nombre": "Animal 2026/835",
-    "especie": "Gato",
-    "raza": "Europeo",
+    "id": "sevilla_2026_819_adoptado",
+    "referencia": "2026/819",
+    "nombre": "Ref: 2026/819",
+    "especie": "Perro",
+    "raza": "American Bully",
     "sexo": "Macho",
     "color": "",
     "chip": "",
-    "fecha": "2026-11-05",
-    "observaciones": "",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/87b8c6fcf2ac2cb4b17e334fa96fc2a3_min.png",
+    "fecha": "2026-11-06",
+    "observaciones": "PERRO MACHO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/74d5ce4367c45489cefaf60bd545fa80_min.png",
     "estado": "adoptado"
   },
   {
@@ -1313,6 +1299,20 @@
     "fecha": "2026-11-05",
     "observaciones": "PERRO MACHO NEGRO",
     "fotoUrl": "",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_835_adoptado",
+    "referencia": "2026/835",
+    "nombre": "Animal 2026/835",
+    "especie": "Gato",
+    "raza": "Europeo",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-11-05",
+    "observaciones": "",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/87b8c6fcf2ac2cb4b17e334fa96fc2a3_min.png",
     "estado": "adoptado"
   },
   {
@@ -1386,20 +1386,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_646_adoptado",
-    "referencia": "2026/646",
-    "nombre": "Ref: 2026/646",
-    "especie": "Gato",
-    "raza": "Comun",
-    "sexo": "Hembra",
-    "color": "Atigrado",
-    "chip": "",
-    "fecha": "2026-10-26",
-    "observaciones": "GATO HEMBRA ATIGRADO CASTRADO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/33b3ada8efee785608ae267403bda41d_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_734_adoptado",
     "referencia": "2026/734",
     "nombre": "Ref: 2026/734",
@@ -1411,6 +1397,20 @@
     "fecha": "2026-10-26",
     "observaciones": "GATO NEGRO  MACHO CASTRADO",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/38b7ce5623b3eed7e6ad0ff3967c29c8_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_646_adoptado",
+    "referencia": "2026/646",
+    "nombre": "Ref: 2026/646",
+    "especie": "Gato",
+    "raza": "Comun",
+    "sexo": "Hembra",
+    "color": "Atigrado",
+    "chip": "",
+    "fecha": "2026-10-26",
+    "observaciones": "GATO HEMBRA ATIGRADO CASTRADO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/33b3ada8efee785608ae267403bda41d_min.png",
     "estado": "adoptado"
   },
   {
@@ -1442,6 +1442,20 @@
     "estado": "adoptado"
   },
   {
+    "id": "sevilla_2026_767_adoptado",
+    "referencia": "2026/767",
+    "nombre": "Ref: 2026/767",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "sexo": "Hembra",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-10-20",
+    "observaciones": "PERRO HEMBRA MESTIZO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/762d4bd83b4d72fe9d771ceed9e53fdc_min.png",
+    "estado": "adoptado"
+  },
+  {
     "id": "sevilla_2026_187_adoptado",
     "referencia": "2026/187",
     "nombre": "Ref: 2026/187",
@@ -1453,6 +1467,20 @@
     "fecha": "2026-10-20",
     "observaciones": "PERRO MACHO MARRON VERDINO",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/90a2fe19c31355979db8b4c5c7ef5fbe_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_804_adoptado",
+    "referencia": "2026/804",
+    "nombre": "Ref: 2026/804",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "sexo": "Macho",
+    "color": "Negro",
+    "chip": "",
+    "fecha": "2026-10-20",
+    "observaciones": "PERRO HEMBRA NEGRO Y MARRON",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/48cc0e8db572f375ce36cf26c13312ba_min.png",
     "estado": "adoptado"
   },
   {
@@ -1484,45 +1512,17 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_767_adoptado",
-    "referencia": "2026/767",
-    "nombre": "Ref: 2026/767",
-    "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-10-20",
-    "observaciones": "PERRO HEMBRA MESTIZO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/762d4bd83b4d72fe9d771ceed9e53fdc_min.png",
-    "estado": "adoptado"
-  },
-  {
-    "id": "sevilla_2026_804_adoptado",
-    "referencia": "2026/804",
-    "nombre": "Ref: 2026/804",
-    "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Macho",
-    "color": "Negro",
-    "chip": "",
-    "fecha": "2026-10-20",
-    "observaciones": "PERRO HEMBRA NEGRO Y MARRON",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/48cc0e8db572f375ce36cf26c13312ba_min.png",
-    "estado": "adoptado"
-  },
-  {
-    "id": "sevilla_2026_771_adoptado",
-    "referencia": "2026/771",
-    "nombre": "Ref: 2026/771",
+    "id": "sevilla_2026_753_adoptado",
+    "referencia": "2026/753",
+    "nombre": "Ref: 2026/753",
     "especie": "Gato",
     "raza": "Comun",
     "sexo": "Hembra",
-    "color": "Atigrado",
+    "color": "Blanco",
     "chip": "",
     "fecha": "2026-10-19",
-    "observaciones": "GATO HEMBRA 2 ATIGRADO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/1384a6d8819f3a6ca84888583ffcffeb_min.png",
+    "observaciones": "GATO HEMBRA BLANCO Y ATIGRADO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/6fa188011547e11a7ec24fadeffb62dd_min.png",
     "estado": "adoptado"
   },
   {
@@ -1540,17 +1540,31 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_753_adoptado",
-    "referencia": "2026/753",
-    "nombre": "Ref: 2026/753",
+    "id": "sevilla_2026_771_adoptado",
+    "referencia": "2026/771",
+    "nombre": "Ref: 2026/771",
     "especie": "Gato",
     "raza": "Comun",
     "sexo": "Hembra",
-    "color": "Blanco",
+    "color": "Atigrado",
     "chip": "",
     "fecha": "2026-10-19",
-    "observaciones": "GATO HEMBRA BLANCO Y ATIGRADO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/6fa188011547e11a7ec24fadeffb62dd_min.png",
+    "observaciones": "GATO HEMBRA 2 ATIGRADO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/1384a6d8819f3a6ca84888583ffcffeb_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_795_adoptado",
+    "referencia": "2026/795",
+    "nombre": "Ref: 2026/795",
+    "especie": "Perro",
+    "raza": "Mastin",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-10-16",
+    "observaciones": "Edad: 3 MESES | PERRO MACHO CACHORRO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/48dd1cde35c80ef68cb6e8d5679a5119_min.png",
     "estado": "adoptado"
   },
   {
@@ -1582,20 +1596,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_795_adoptado",
-    "referencia": "2026/795",
-    "nombre": "Ref: 2026/795",
-    "especie": "Perro",
-    "raza": "Mastin",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-10-16",
-    "observaciones": "Edad: 3 MESES | PERRO MACHO CACHORRO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/48dd1cde35c80ef68cb6e8d5679a5119_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_800_adoptado",
     "referencia": "2026/800",
     "nombre": "Ref: 2026/800",
@@ -1624,31 +1624,17 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_769_adoptado",
-    "referencia": "2026/769",
-    "nombre": "Ref: 2026/769",
+    "id": "sevilla_2026_689_adoptado",
+    "referencia": "2026/689",
+    "nombre": "Animal 2026/689",
     "especie": "Perro",
-    "raza": "Galgos",
-    "sexo": "Macho",
+    "raza": "Pastor Belga Malinois",
+    "sexo": "Desconocido",
     "color": "",
     "chip": "",
     "fecha": "2026-10-13",
-    "observaciones": "Edad: 4 MESES | GALGO MACHO VERDINO ENTRE 4 A 5 MESES",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/6602f7b4c8b19115fe3a90c68b28c296_min.png",
-    "estado": "adoptado"
-  },
-  {
-    "id": "sevilla_2026_773_adoptado",
-    "referencia": "2026/773",
-    "nombre": "Ref: 2026/773",
-    "especie": "Gato",
-    "raza": "Comun",
-    "sexo": "Macho",
-    "color": "Atigrado",
-    "chip": "",
-    "fecha": "2026-10-13",
-    "observaciones": "GATO MACHO 1 ATIGRADO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/a9ade74ba3e23408d01a89499b149f08_min.png",
+    "observaciones": "",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/1a5674c307ac811d44ffb3cd3b7f1861_min.png",
     "estado": "adoptado"
   },
   {
@@ -1680,20 +1666,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_796_adoptado",
-    "referencia": "2026/796",
-    "nombre": "Ref: 2026/796",
-    "especie": "Perro",
-    "raza": "Mastin",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-10-13",
-    "observaciones": "Edad: 3 MESES | PERRO HEMBRA 1 CACHORRO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/f39c265fb53baf1f28b86f8707ad7de1_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_690_adoptado",
     "referencia": "2026/690",
     "nombre": "Animal 2026/690",
@@ -1708,31 +1680,45 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_689_adoptado",
-    "referencia": "2026/689",
-    "nombre": "Animal 2026/689",
+    "id": "sevilla_2026_769_adoptado",
+    "referencia": "2026/769",
+    "nombre": "Ref: 2026/769",
     "especie": "Perro",
-    "raza": "Pastor Belga Malinois",
-    "sexo": "Desconocido",
+    "raza": "Galgos",
+    "sexo": "Macho",
     "color": "",
     "chip": "",
     "fecha": "2026-10-13",
-    "observaciones": "",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/1a5674c307ac811d44ffb3cd3b7f1861_min.png",
+    "observaciones": "Edad: 4 MESES | GALGO MACHO VERDINO ENTRE 4 A 5 MESES",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/6602f7b4c8b19115fe3a90c68b28c296_min.png",
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_649_adoptado",
-    "referencia": "2026/649",
-    "nombre": "Ref: 2026/649",
+    "id": "sevilla_2026_796_adoptado",
+    "referencia": "2026/796",
+    "nombre": "Ref: 2026/796",
     "especie": "Perro",
-    "raza": "Mestizo",
+    "raza": "Mastin",
     "sexo": "Hembra",
     "color": "",
     "chip": "",
-    "fecha": "2026-10-09",
-    "observaciones": "PERRO HEMBRA 2",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/05b2049adc12bc6c1fde0ddc094f6216_min.png",
+    "fecha": "2026-10-13",
+    "observaciones": "Edad: 3 MESES | PERRO HEMBRA 1 CACHORRO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/f39c265fb53baf1f28b86f8707ad7de1_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_773_adoptado",
+    "referencia": "2026/773",
+    "nombre": "Ref: 2026/773",
+    "especie": "Gato",
+    "raza": "Comun",
+    "sexo": "Macho",
+    "color": "Atigrado",
+    "chip": "",
+    "fecha": "2026-10-13",
+    "observaciones": "GATO MACHO 1 ATIGRADO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/a9ade74ba3e23408d01a89499b149f08_min.png",
     "estado": "adoptado"
   },
   {
@@ -1747,6 +1733,34 @@
     "fecha": "2026-10-09",
     "observaciones": "",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/e0252dbb5c145c11fc2a711b15a8cacd_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_687_adoptado",
+    "referencia": "2026/687",
+    "nombre": "Animal 2026/687",
+    "especie": "Perro",
+    "raza": "Pastor Belga Malinois",
+    "sexo": "Desconocido",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-10-09",
+    "observaciones": "",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/417f0dc5907b322d6557be27ccef7c7a_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_649_adoptado",
+    "referencia": "2026/649",
+    "nombre": "Ref: 2026/649",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "sexo": "Hembra",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-10-09",
+    "observaciones": "PERRO HEMBRA 2",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/05b2049adc12bc6c1fde0ddc094f6216_min.png",
     "estado": "adoptado"
   },
   {
@@ -1778,20 +1792,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_687_adoptado",
-    "referencia": "2026/687",
-    "nombre": "Animal 2026/687",
-    "especie": "Perro",
-    "raza": "Pastor Belga Malinois",
-    "sexo": "Desconocido",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-10-09",
-    "observaciones": "",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/417f0dc5907b322d6557be27ccef7c7a_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_668_adoptado",
     "referencia": "2026/668",
     "nombre": "Pepe (2026/668)",
@@ -1806,20 +1806,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_65_adoptado",
-    "referencia": "2026/65",
-    "nombre": "Ref: 2026/65",
-    "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "Con chip (sin nº especificado)",
-    "fecha": "2026-10-07",
-    "observaciones": "EQUIPO DE RESCATE ANIMAL DEL AYUNTAMIENTO RECOGE ANIMAL CON CHIP Y APARENTE BUEN ESTADO. SE PROCEDE A CONTACTAR CON EL PROPIETARIO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/34b4d8f9361efbceb0ed182e93c1e7c6_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_755_adoptado",
     "referencia": "2026/755",
     "nombre": "Ref: 2026/755",
@@ -1831,6 +1817,20 @@
     "fecha": "2026-10-07",
     "observaciones": "PERRO HEMBRA PASTOR BELGA MALINOIS",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/647dfa6c13a4b77fc538d7b8203534db_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_65_adoptado",
+    "referencia": "2026/65",
+    "nombre": "Ref: 2026/65",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "Con chip (sin nº especificado)",
+    "fecha": "2026-10-07",
+    "observaciones": "EQUIPO DE RESCATE ANIMAL DEL AYUNTAMIENTO RECOGE ANIMAL CON CHIP Y APARENTE BUEN ESTADO. SE PROCEDE A CONTACTAR CON EL PROPIETARIO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/34b4d8f9361efbceb0ed182e93c1e7c6_min.png",
     "estado": "adoptado"
   },
   {
@@ -1890,20 +1890,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_173_adoptado",
-    "referencia": "2026/173",
-    "nombre": "Ref: 2026/173",
-    "especie": "Perro",
-    "raza": "Mastin",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-09-25",
-    "observaciones": "PERRO HEMBRA BEIGE",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/34b013acaa541f5ccdfe2e773710af60_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2022_3709_adoptado",
     "referencia": "2022/3709",
     "nombre": "Ref: 2022/3709",
@@ -1929,6 +1915,20 @@
     "fecha": "2026-09-25",
     "observaciones": "PERRO MACHO MEZCLA SCHNAUZER",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/cd0feb9cacce3716b52a9f228a833df7_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_173_adoptado",
+    "referencia": "2026/173",
+    "nombre": "Ref: 2026/173",
+    "especie": "Perro",
+    "raza": "Mastin",
+    "sexo": "Hembra",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-09-25",
+    "observaciones": "PERRO HEMBRA BEIGE",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/34b013acaa541f5ccdfe2e773710af60_min.png",
     "estado": "adoptado"
   },
   {
@@ -2016,20 +2016,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_671_adoptado",
-    "referencia": "2026/671",
-    "nombre": "Ref: 2026/671",
-    "especie": "Gato",
-    "raza": "Comun",
-    "sexo": "Hembra",
-    "color": "Negro",
-    "chip": "",
-    "fecha": "2026-09-07",
-    "observaciones": "GATO HEMBRA NEGRO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/9eb79407615876b40e94061bd4a90672_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_648_adoptado",
     "referencia": "2026/648",
     "nombre": "Ref: 2026/648",
@@ -2044,6 +2030,20 @@
     "estado": "adoptado"
   },
   {
+    "id": "sevilla_2026_671_adoptado",
+    "referencia": "2026/671",
+    "nombre": "Ref: 2026/671",
+    "especie": "Gato",
+    "raza": "Comun",
+    "sexo": "Hembra",
+    "color": "Negro",
+    "chip": "",
+    "fecha": "2026-09-07",
+    "observaciones": "GATO HEMBRA NEGRO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/9eb79407615876b40e94061bd4a90672_min.png",
+    "estado": "adoptado"
+  },
+  {
     "id": "sevilla_2026_602_adoptado",
     "referencia": "2026/602",
     "nombre": "Ref: 2026/602",
@@ -2055,6 +2055,20 @@
     "fecha": "2026-09-07",
     "observaciones": "PERRO HEMBRA",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/174a1c8179c9729a6e84866177d171b7_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_531_adoptado",
+    "referencia": "2026/531",
+    "nombre": "Ref: 2026/531",
+    "especie": "Gato",
+    "raza": "Gato Cachorro",
+    "sexo": "Hembra",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-09-04",
+    "observaciones": "GATO HEMBRA ATIGRADA Y BLANCA",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/752aaa9ba308a68ea65338b3a5f7e2cc_min.png",
     "estado": "adoptado"
   },
   {
@@ -2086,20 +2100,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_531_adoptado",
-    "referencia": "2026/531",
-    "nombre": "Ref: 2026/531",
-    "especie": "Gato",
-    "raza": "Gato Cachorro",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-09-04",
-    "observaciones": "GATO HEMBRA ATIGRADA Y BLANCA",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/752aaa9ba308a68ea65338b3a5f7e2cc_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_638_adoptado",
     "referencia": "2026/638",
     "nombre": "Ref: 2026/638",
@@ -2128,34 +2128,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_623_adoptado",
-    "referencia": "2026/623",
-    "nombre": "Ref: 2026/623",
-    "especie": "Gato",
-    "raza": "Comun",
-    "sexo": "Macho",
-    "color": "Atigrado",
-    "chip": "",
-    "fecha": "2026-09-02",
-    "observaciones": "GATO MACHO ATIGRADO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/06f194b57a1ad532344bd6a27d8dec2a_min.png",
-    "estado": "adoptado"
-  },
-  {
-    "id": "sevilla_2026_664_adoptado",
-    "referencia": "2026/664",
-    "nombre": "Ref: 2026/664",
-    "especie": "Gato",
-    "raza": "Siames",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-09-02",
-    "observaciones": "GATO MACHO 2 SIAMES",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/9a308a6b3816c5d628e6a4e42f3c9ccd_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_619_adoptado",
     "referencia": "2026/619",
     "nombre": "Ref: 2026/619",
@@ -2181,6 +2153,34 @@
     "fecha": "2026-09-02",
     "observaciones": "GATO MACHO SIAMES TABBY",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/c64a653b903b06ef2d362b08118afbbf_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_664_adoptado",
+    "referencia": "2026/664",
+    "nombre": "Ref: 2026/664",
+    "especie": "Gato",
+    "raza": "Siames",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-09-02",
+    "observaciones": "GATO MACHO 2 SIAMES",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/9a308a6b3816c5d628e6a4e42f3c9ccd_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_623_adoptado",
+    "referencia": "2026/623",
+    "nombre": "Ref: 2026/623",
+    "especie": "Gato",
+    "raza": "Comun",
+    "sexo": "Macho",
+    "color": "Atigrado",
+    "chip": "",
+    "fecha": "2026-09-02",
+    "observaciones": "GATO MACHO ATIGRADO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/06f194b57a1ad532344bd6a27d8dec2a_min.png",
     "estado": "adoptado"
   },
   {
@@ -3136,17 +3136,17 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2025_9_adoptado",
-    "referencia": "2025/9",
-    "nombre": "Animal 2025/9",
+    "id": "sevilla_2026_438_adoptado",
+    "referencia": "2026/438",
+    "nombre": "Ref: 2026/438",
     "especie": "Perro",
     "raza": "Mestizo",
     "sexo": "Macho",
     "color": "",
     "chip": "",
     "fecha": "2026-06-22",
-    "observaciones": "",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/a991a7b91579641c40e00505b9501213_min.png",
+    "observaciones": "Edad: 3 AÑOS | PERRO MACHO MESTIZO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/a5cf9bd5e9b710edcbe7519c02a85b13_min.png",
     "estado": "adoptado"
   },
   {
@@ -3164,20 +3164,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_438_adoptado",
-    "referencia": "2026/438",
-    "nombre": "Ref: 2026/438",
-    "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-06-22",
-    "observaciones": "Edad: 3 AÑOS | PERRO MACHO MESTIZO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/a5cf9bd5e9b710edcbe7519c02a85b13_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_391_adoptado",
     "referencia": "2026/391",
     "nombre": "Ref: 2026/391",
@@ -3192,17 +3178,17 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_10_adoptado",
-    "referencia": "2026/10",
-    "nombre": "Ref: 2026/10",
+    "id": "sevilla_2025_9_adoptado",
+    "referencia": "2025/9",
+    "nombre": "Animal 2025/9",
     "especie": "Perro",
-    "raza": "Bullterrier",
-    "sexo": "Hembra",
+    "raza": "Mestizo",
+    "sexo": "Macho",
     "color": "",
     "chip": "",
-    "fecha": "2026-06-18",
-    "observaciones": "EQUIPO DE RESCATE ANIMAL DEL AYUNTAMIENTO AUXILIA ANIMAL CRUCE DE BULL TERRIER CON MICROCHIP (SE ESTÁ LOCALIZANDO AL PROPIETARIO)",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/ebb868a3588b1c048f45c76aabc22592_min.png",
+    "fecha": "2026-06-22",
+    "observaciones": "",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/a991a7b91579641c40e00505b9501213_min.png",
     "estado": "adoptado"
   },
   {
@@ -3220,17 +3206,17 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_420_adoptado",
-    "referencia": "2026/420",
-    "nombre": "Ref: 2026/420",
-    "especie": "Otro",
-    "raza": "Cerdo",
-    "sexo": "Desconocido",
+    "id": "sevilla_2026_10_adoptado",
+    "referencia": "2026/10",
+    "nombre": "Ref: 2026/10",
+    "especie": "Perro",
+    "raza": "Bullterrier",
+    "sexo": "Hembra",
     "color": "",
     "chip": "",
-    "fecha": "2026-06-15",
-    "observaciones": "CERDO MINIPIG 1 ( SON DOS)",
-    "fotoUrl": "",
+    "fecha": "2026-06-18",
+    "observaciones": "EQUIPO DE RESCATE ANIMAL DEL AYUNTAMIENTO AUXILIA ANIMAL CRUCE DE BULL TERRIER CON MICROCHIP (SE ESTÁ LOCALIZANDO AL PROPIETARIO)",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/ebb868a3588b1c048f45c76aabc22592_min.png",
     "estado": "adoptado"
   },
   {
@@ -3262,6 +3248,20 @@
     "estado": "adoptado"
   },
   {
+    "id": "sevilla_2026_420_adoptado",
+    "referencia": "2026/420",
+    "nombre": "Ref: 2026/420",
+    "especie": "Otro",
+    "raza": "Cerdo",
+    "sexo": "Desconocido",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-06-15",
+    "observaciones": "CERDO MINIPIG 1 ( SON DOS)",
+    "fotoUrl": "",
+    "estado": "adoptado"
+  },
+  {
     "id": "sevilla_2026_421_adoptado",
     "referencia": "2026/421",
     "nombre": "Ref: 2026/421",
@@ -3290,20 +3290,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_406_adoptado",
-    "referencia": "2026/406",
-    "nombre": "Ref: 2026/406",
-    "especie": "Perro",
-    "raza": "Border Collie",
-    "sexo": "Macho",
-    "color": "Negro",
-    "chip": "",
-    "fecha": "2026-06-08",
-    "observaciones": "PERRO MACHO CACHORRO NEGRO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/8f3aa1e6561b855f3d16e5bb769c14a1_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_405_adoptado",
     "referencia": "2026/405",
     "nombre": "Ref: 2026/405",
@@ -3318,31 +3304,17 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2022_3952_adoptado",
-    "referencia": "2022/3952",
-    "nombre": "Animal 2022/3952",
+    "id": "sevilla_2026_406_adoptado",
+    "referencia": "2026/406",
+    "nombre": "Ref: 2026/406",
     "especie": "Perro",
-    "raza": "Cruzado",
+    "raza": "Border Collie",
     "sexo": "Macho",
-    "color": "",
+    "color": "Negro",
     "chip": "",
-    "fecha": "2026-06-05",
-    "observaciones": "",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/9688ab9bf99c3782791c694daec0a237_min.png",
-    "estado": "adoptado"
-  },
-  {
-    "id": "sevilla_2022_3950_adoptado",
-    "referencia": "2022/3950",
-    "nombre": "Animal 2022/3950",
-    "especie": "Perro",
-    "raza": "Cruzado",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-06-05",
-    "observaciones": "",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/9816bd5691e48a8ed4481aa88005658a_min.png",
+    "fecha": "2026-06-08",
+    "observaciones": "PERRO MACHO CACHORRO NEGRO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/8f3aa1e6561b855f3d16e5bb769c14a1_min.png",
     "estado": "adoptado"
   }
 ]
