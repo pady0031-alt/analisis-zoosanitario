@@ -3122,20 +3122,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_443_adoptado",
-    "referencia": "2026/443",
-    "nombre": "Ref: 2026/443",
-    "especie": "Gato",
-    "raza": "Común",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-06-26",
-    "observaciones": "GATO HEMBRA NARANJA Y BLANCA",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/b92ce72529fb603d384b5696664d41cd_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_456_adoptado",
     "referencia": "2026/456",
     "nombre": "Ref: 2026/456",
@@ -3150,45 +3136,17 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2025_10_adoptado",
-    "referencia": "2025/10",
-    "nombre": "Animal 2025/10",
-    "especie": "Perro",
-    "raza": "Mestizo",
+    "id": "sevilla_2026_443_adoptado",
+    "referencia": "2026/443",
+    "nombre": "Ref: 2026/443",
+    "especie": "Gato",
+    "raza": "Común",
     "sexo": "Hembra",
     "color": "",
     "chip": "",
-    "fecha": "2026-06-22",
-    "observaciones": "",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/d3436652ea152e36ed158642b878abaa_min.png",
-    "estado": "adoptado"
-  },
-  {
-    "id": "sevilla_2025_9_adoptado",
-    "referencia": "2025/9",
-    "nombre": "Animal 2025/9",
-    "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-06-22",
-    "observaciones": "",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/a991a7b91579641c40e00505b9501213_min.png",
-    "estado": "adoptado"
-  },
-  {
-    "id": "sevilla_2026_439_adoptado",
-    "referencia": "2026/439",
-    "nombre": "Ref: 2026/439",
-    "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-06-22",
-    "observaciones": "PERRO MACHO MESTIZO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/0c90b04f69822b37fb68b33bea3e9cc0_min.png",
+    "fecha": "2026-06-26",
+    "observaciones": "GATO HEMBRA NARANJA Y BLANCA",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/b92ce72529fb603d384b5696664d41cd_min.png",
     "estado": "adoptado"
   },
   {
@@ -3206,6 +3164,34 @@
     "estado": "adoptado"
   },
   {
+    "id": "sevilla_2026_439_adoptado",
+    "referencia": "2026/439",
+    "nombre": "Ref: 2026/439",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-06-22",
+    "observaciones": "PERRO MACHO MESTIZO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/0c90b04f69822b37fb68b33bea3e9cc0_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2025_10_adoptado",
+    "referencia": "2025/10",
+    "nombre": "Animal 2025/10",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "sexo": "Hembra",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-06-22",
+    "observaciones": "",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/d3436652ea152e36ed158642b878abaa_min.png",
+    "estado": "adoptado"
+  },
+  {
     "id": "sevilla_2026_391_adoptado",
     "referencia": "2026/391",
     "nombre": "Ref: 2026/391",
@@ -3217,6 +3203,20 @@
     "fecha": "2026-06-22",
     "observaciones": "GATO HEMBRA TRICOLOR",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/b317656e5645ec9192614ad719092123_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2025_9_adoptado",
+    "referencia": "2025/9",
+    "nombre": "Animal 2025/9",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-06-22",
+    "observaciones": "",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/a991a7b91579641c40e00505b9501213_min.png",
     "estado": "adoptado"
   },
   {
@@ -3301,20 +3301,6 @@
     "fecha": "2026-06-15",
     "observaciones": "PERRO MACHO MESTIZO ( CACHORRO)",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/8a0d97fa2c4f256da05aed4fc5731f88_min.png",
-    "estado": "adoptado"
-  },
-  {
-    "id": "sevilla_2026_422_adoptado",
-    "referencia": "2026/422",
-    "nombre": "Ref: 2026/422",
-    "especie": "Ave",
-    "raza": "Cotorra",
-    "sexo": "Desconocido",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-06-12",
-    "observaciones": "COTORRA",
-    "fotoUrl": "",
     "estado": "adoptado"
   }
 ]
