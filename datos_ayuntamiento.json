@@ -1036,6 +1036,20 @@
     "estado": "adoptable"
   },
   {
+    "id": "sevilla_2026_977_adoptable",
+    "referencia": "2026/977",
+    "nombre": "Ref: 2026/977",
+    "especie": "Perro",
+    "raza": "Cruzado App",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-12-14",
+    "observaciones": "Edad: 2 MESES | PERRO CACHORRO MACHO CRUZADO PPP",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/305be5000309de3c64acdc876dd1d000_min.png",
+    "estado": "adoptable"
+  },
+  {
     "id": "sevilla_2026_947_adoptado",
     "referencia": "2026/947",
     "nombre": "Ref: 2026/947",
