@@ -14,6 +14,34 @@
     "estado": "perdido"
   },
   {
+    "id": "sevilla_2026_995_perdido",
+    "referencia": "2026/995",
+    "nombre": "Ref: 2026/995",
+    "especie": "Perro",
+    "raza": "Podenco",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-12-17",
+    "observaciones": "PERRO MACHO PODENCO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/b4a2d58917bc6ea31e8eb90a56d17b57_min.png",
+    "estado": "perdido"
+  },
+  {
+    "id": "sevilla_2026_996_perdido",
+    "referencia": "2026/996",
+    "nombre": "Ref: 2026/996",
+    "especie": "Gato",
+    "raza": "Comun",
+    "sexo": "Macho",
+    "color": "Atigrado",
+    "chip": "",
+    "fecha": "2026-12-16",
+    "observaciones": "GATO MACHO GRIS ATIGRADO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/3804291b625f09a7a6fdb03536884380_min.png",
+    "estado": "perdido"
+  },
+  {
     "id": "sevilla_2026_973_perdido",
     "referencia": "2026/973",
     "nombre": "Ref: 2026/973",
