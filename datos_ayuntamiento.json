@@ -1,5 +1,19 @@
 [
   {
+    "id": "sevilla_2026_1001_perdido",
+    "referencia": "2026/1001",
+    "nombre": "Ref: 2026/1001",
+    "especie": "Perro",
+    "raza": "Cruzado App",
+    "sexo": "Desconocido",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-12-21",
+    "observaciones": "PERRO HEMBRA CRUCE DE AMERICAN BULLY",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/52a879adf766567f6631d60bd230703c_min.png",
+    "estado": "perdido"
+  },
+  {
     "id": "sevilla_2026_1003_perdido",
     "referencia": "2026/1003",
     "nombre": "Ref: 2026/1003",
@@ -14,20 +28,6 @@
     "estado": "perdido"
   },
   {
-    "id": "sevilla_2026_995_perdido",
-    "referencia": "2026/995",
-    "nombre": "Ref: 2026/995",
-    "especie": "Perro",
-    "raza": "Podenco",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-12-17",
-    "observaciones": "PERRO MACHO PODENCO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/b4a2d58917bc6ea31e8eb90a56d17b57_min.png",
-    "estado": "perdido"
-  },
-  {
     "id": "sevilla_2026_996_perdido",
     "referencia": "2026/996",
     "nombre": "Ref: 2026/996",
@@ -39,20 +39,6 @@
     "fecha": "2026-12-16",
     "observaciones": "GATO MACHO GRIS ATIGRADO",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/3804291b625f09a7a6fdb03536884380_min.png",
-    "estado": "perdido"
-  },
-  {
-    "id": "sevilla_2026_973_perdido",
-    "referencia": "2026/973",
-    "nombre": "Ref: 2026/973",
-    "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-12-09",
-    "observaciones": "PERRO HEMBRA MESTIZO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/5526b2af84e423459bd04c557ea92eef_min.png",
     "estado": "perdido"
   },
   {
@@ -81,20 +67,6 @@
     "fecha": "2026-10-23",
     "observaciones": "",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/e85a52a1705bf6cc02d2492466b8aa17_min.png",
-    "estado": "perdido"
-  },
-  {
-    "id": "sevilla_2026_829_perdido",
-    "referencia": "2026/829",
-    "nombre": "Ref: 2026/829",
-    "especie": "Perro",
-    "raza": "Mastin",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-10-20",
-    "observaciones": "PERRO HEMBRA",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/a5fd8604c164b786af7961dda18e4492_min.png",
     "estado": "perdido"
   },
   {
@@ -1008,20 +980,6 @@
     "estado": "adoptable"
   },
   {
-    "id": "sevilla_2026_766_adoptable",
-    "referencia": "2026/766",
-    "nombre": "Ref: 2026/766",
-    "especie": "Perro",
-    "raza": "Pit Bull",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-09-29",
-    "observaciones": "PERRO HEMBRA PIT BULL",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/23f2e81d6faad357db42aab46b5eb972_min.png",
-    "estado": "adoptable"
-  },
-  {
     "id": "sevilla_2026_785_adoptable",
     "referencia": "2026/785",
     "nombre": "Ref: 2026/785",
@@ -1092,6 +1050,34 @@
     "estado": "adoptable"
   },
   {
+    "id": "sevilla_2026_973_adoptado",
+    "referencia": "2026/973",
+    "nombre": "Ref: 2026/973",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "sexo": "Hembra",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-12-22",
+    "observaciones": "PERRO HEMBRA MESTIZO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/5526b2af84e423459bd04c557ea92eef_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_829_adoptado",
+    "referencia": "2026/829",
+    "nombre": "Ref: 2026/829",
+    "especie": "Perro",
+    "raza": "Mastin",
+    "sexo": "Hembra",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-12-22",
+    "observaciones": "PERRO HEMBRA",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/a5fd8604c164b786af7961dda18e4492_min.png",
+    "estado": "adoptado"
+  },
+  {
     "id": "sevilla_2026_978_adoptado",
     "referencia": "2026/978",
     "nombre": "Ref: 2026/978",
@@ -1120,17 +1106,17 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_733_adoptado",
-    "referencia": "2026/733",
-    "nombre": "Ref: 2026/733",
-    "especie": "Gato",
-    "raza": "Comun",
-    "sexo": "Macho",
-    "color": "Negro",
+    "id": "sevilla_2026_945_adoptado",
+    "referencia": "2026/945",
+    "nombre": "Ref: 2026/945",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "sexo": "Hembra",
+    "color": "",
     "chip": "",
     "fecha": "2026-12-09",
-    "observaciones": "GATO MACHO BLANCO Y NEGRO CASTRADO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/72bbdf128a46e36943d9da7758159b89_min.png",
+    "observaciones": "PERRO HEMBRA MESTIZO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/4e05eedc944483702607e5fd899bdfbc_min.png",
     "estado": "adoptado"
   },
   {
@@ -1148,17 +1134,17 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_945_adoptado",
-    "referencia": "2026/945",
-    "nombre": "Ref: 2026/945",
-    "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Hembra",
-    "color": "",
+    "id": "sevilla_2026_733_adoptado",
+    "referencia": "2026/733",
+    "nombre": "Ref: 2026/733",
+    "especie": "Gato",
+    "raza": "Comun",
+    "sexo": "Macho",
+    "color": "Negro",
     "chip": "",
     "fecha": "2026-12-09",
-    "observaciones": "PERRO HEMBRA MESTIZO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/4e05eedc944483702607e5fd899bdfbc_min.png",
+    "observaciones": "GATO MACHO BLANCO Y NEGRO CASTRADO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/72bbdf128a46e36943d9da7758159b89_min.png",
     "estado": "adoptado"
   },
   {
