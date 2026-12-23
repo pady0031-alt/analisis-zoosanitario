@@ -1,5 +1,19 @@
 [
   {
+    "id": "sevilla_2026_1050_perdido",
+    "referencia": "2026/1050",
+    "nombre": "Ref: 2026/1050",
+    "especie": "Perro",
+    "raza": "Podenco",
+    "sexo": "Hembra",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-12-23",
+    "observaciones": "PERRO PODENCO HEMBRA",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/7ac89d2ec12815a0600a749248db9f15_min.png",
+    "estado": "perdido"
+  },
+  {
     "id": "sevilla_2026_1001_perdido",
     "referencia": "2026/1001",
     "nombre": "Ref: 2026/1001",
@@ -165,20 +179,6 @@
     "fecha": "2026-05-15",
     "observaciones": "",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/67715d2def8b3f7df652daf084f55a49_min.png",
-    "estado": "perdido"
-  },
-  {
-    "id": "sevilla_2026_227_perdido",
-    "referencia": "2026/227",
-    "nombre": "Ref: 2026/227",
-    "especie": "Perro",
-    "raza": "Pastor Belga Malinois",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-04-17",
-    "observaciones": "PERRO HEMBRA PASTOR BELGA MALINOIS",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/e212314e29b94c1706f82e55c4645a8b_min.png",
     "estado": "perdido"
   },
   {
