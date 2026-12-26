@@ -3176,33 +3176,5 @@
     "observaciones": "",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/afee90bd3558e98c2e38146db2dce44d_min.png",
     "estado": "adoptado"
-  },
-  {
-    "id": "sevilla_2026_456_adoptado",
-    "referencia": "2026/456",
-    "nombre": "Ref: 2026/456",
-    "especie": "Perro",
-    "raza": "Pincher",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-06-26",
-    "observaciones": "PERRO HEMBRA MESTIZO PINCHER",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/90fcf6aad958e0db572ea34cc7513db7_min.png",
-    "estado": "adoptado"
-  },
-  {
-    "id": "sevilla_2026_443_adoptado",
-    "referencia": "2026/443",
-    "nombre": "Ref: 2026/443",
-    "especie": "Gato",
-    "raza": "Común",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-06-26",
-    "observaciones": "GATO HEMBRA NARANJA Y BLANCA",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/b92ce72529fb603d384b5696664d41cd_min.png",
-    "estado": "adoptado"
   }
 ]
