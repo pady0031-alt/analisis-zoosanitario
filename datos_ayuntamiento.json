@@ -1,16 +1,16 @@
 [
   {
-    "id": "sevilla_2026_1081_perdido",
-    "referencia": "2026/1081",
-    "nombre": "Ref: 2026/1081",
+    "id": "sevilla_2026_1088_perdido",
+    "referencia": "2026/1088",
+    "nombre": "Ref: 2026/1088",
     "especie": "Perro",
-    "raza": "Yorkshire",
+    "raza": "Cruzado",
     "sexo": "Macho",
     "color": "",
     "chip": "",
     "fecha": "2026-12-28",
-    "observaciones": "PERRO MACHO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/169d84f82a7899c236be3b5f6d4f330b_min.png",
+    "observaciones": "PERRO CRUCE LABRADOR",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/eaaf4b2c2f2339deec0abf9dc1af5a6c_min.png",
     "estado": "perdido"
   },
   {
@@ -28,20 +28,6 @@
     "estado": "perdido"
   },
   {
-    "id": "sevilla_2026_1001_perdido",
-    "referencia": "2026/1001",
-    "nombre": "Ref: 2026/1001",
-    "especie": "Perro",
-    "raza": "Cruzado App",
-    "sexo": "Desconocido",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-12-21",
-    "observaciones": "PERRO HEMBRA CRUCE DE AMERICAN BULLY",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/52a879adf766567f6631d60bd230703c_min.png",
-    "estado": "perdido"
-  },
-  {
     "id": "sevilla_2026_1003_perdido",
     "referencia": "2026/1003",
     "nombre": "Ref: 2026/1003",
@@ -53,6 +39,20 @@
     "fecha": "2026-12-21",
     "observaciones": "GATO COLOR NARANJA",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/7a16805b9785eb76f3b2ddd82cc4b3dc_min.png",
+    "estado": "perdido"
+  },
+  {
+    "id": "sevilla_2026_1001_perdido",
+    "referencia": "2026/1001",
+    "nombre": "Ref: 2026/1001",
+    "especie": "Perro",
+    "raza": "Cruzado App",
+    "sexo": "Desconocido",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-12-21",
+    "observaciones": "PERRO HEMBRA CRUCE DE AMERICAN BULLY",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/52a879adf766567f6631d60bd230703c_min.png",
     "estado": "perdido"
   },
   {
@@ -112,20 +112,6 @@
     "estado": "perdido"
   },
   {
-    "id": "sevilla_2026_806_perdido",
-    "referencia": "2026/806",
-    "nombre": "Ref: 2026/806",
-    "especie": "Perro",
-    "raza": "Mastin",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-10-13",
-    "observaciones": "PERRO MACHO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/7bcc4ed7a6f9f213acb60877fd84c6a6_min.png",
-    "estado": "perdido"
-  },
-  {
     "id": "sevilla_2026_810_perdido",
     "referencia": "2026/810",
     "nombre": "Ref: 2026/810",
@@ -137,6 +123,20 @@
     "fecha": "2026-10-13",
     "observaciones": "PERRO MESTIZO HEMBRA",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/bbc568ebf7db7672b3c44dca315650d6_min.png",
+    "estado": "perdido"
+  },
+  {
+    "id": "sevilla_2026_806_perdido",
+    "referencia": "2026/806",
+    "nombre": "Ref: 2026/806",
+    "especie": "Perro",
+    "raza": "Mastin",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-10-13",
+    "observaciones": "PERRO MACHO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/7bcc4ed7a6f9f213acb60877fd84c6a6_min.png",
     "estado": "perdido"
   },
   {
@@ -305,34 +305,6 @@
     "fecha": "2023-01-09",
     "observaciones": "",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/73396bb3e7a377d245f546a95bba579e_min.png",
-    "estado": "adoptable"
-  },
-  {
-    "id": "sevilla_2023_74_adoptable",
-    "referencia": "2023/74",
-    "nombre": "Ref: 2023/74",
-    "especie": "Perro",
-    "raza": "American Staffordshire Terrier",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2023-01-16",
-    "observaciones": "ES OBLIGATORIO PARA SU TENENCIA, POSEER O TRAMITAR LICENCIA DE ANIMALES POTENCIALMENTE PELIGROSOS. MAS INFORMACION: ORDENANZA MUNICIPAL PROTECCIÓN, BIENESTAR Y TENENCIA RESPONSABLE DE ANIMALES. BOP Nº 53 DE 5 DE MARZO DE 2020. ART. 19. LABORATORIO MUNICIPAL TELF: 955473343.",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/c8b33f238ba103d5687ef96d9aca3e55_min.png",
-    "estado": "adoptable"
-  },
-  {
-    "id": "sevilla_2023_112_adoptable",
-    "referencia": "2023/112",
-    "nombre": "Ref: 2023/112",
-    "especie": "Perro",
-    "raza": "Pit Bull",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2023-02-01",
-    "observaciones": "ES OBLIGATORIO PARA SU TENENCIA, POSEER O TRAMITAR LICENCIA DE ANIMALES POTENCIALMENTE PELIGROSOS. MAS INFORMACION: ORDENANZA MUNICIPAL PROTECCIÓN, BIENESTAR Y TENENCIA RESPONSABLE DE ANIMALES. BOP Nº 53 DE 5 DE MARZO DE 2020. ART. 19. LABORATORIO MUNICIPAL TELF: 955473343.",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/526abab5a8a49a90360d3a4dc75c9c44_min.png",
     "estado": "adoptable"
   },
   {
@@ -686,20 +658,6 @@
     "estado": "adoptable"
   },
   {
-    "id": "sevilla_2024_4173_adoptable",
-    "referencia": "2024/4173",
-    "nombre": "Ref: 2024/4173",
-    "especie": "Perro",
-    "raza": "Pit Bull",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2024-11-25",
-    "observaciones": "Edad: 7 MESES | BUEN CARACTER , ACTIVA",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/010a09bf75606341a53199b86af238e5_min.png",
-    "estado": "adoptable"
-  },
-  {
     "id": "sevilla_2024_4174_adoptable",
     "referencia": "2024/4174",
     "nombre": "Ref: 2024/4174",
@@ -711,6 +669,20 @@
     "fecha": "2024-11-25",
     "observaciones": "Edad: 8 MESES | BUEN CARACTER Y ACTIVO",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/34afc7c162e431c79c97c5451337fa8f_min.png",
+    "estado": "adoptable"
+  },
+  {
+    "id": "sevilla_2024_4173_adoptable",
+    "referencia": "2024/4173",
+    "nombre": "Ref: 2024/4173",
+    "especie": "Perro",
+    "raza": "Pit Bull",
+    "sexo": "Hembra",
+    "color": "",
+    "chip": "",
+    "fecha": "2024-11-25",
+    "observaciones": "Edad: 7 MESES | BUEN CARACTER , ACTIVA",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/010a09bf75606341a53199b86af238e5_min.png",
     "estado": "adoptable"
   },
   {
@@ -1050,17 +1022,17 @@
     "estado": "adoptable"
   },
   {
-    "id": "sevilla_2026_977_adoptado",
-    "referencia": "2026/977",
-    "nombre": "Ref: 2026/977",
+    "id": "sevilla_2023_112_adoptado",
+    "referencia": "2023/112",
+    "nombre": "Ref: 2023/112",
     "especie": "Perro",
-    "raza": "Cruzado App",
+    "raza": "Pit Bull",
     "sexo": "Macho",
     "color": "",
     "chip": "",
-    "fecha": "2026-12-28",
-    "observaciones": "Edad: 2 MESES | PERRO CACHORRO MACHO CRUZADO PPP",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/305be5000309de3c64acdc876dd1d000_min.png",
+    "fecha": "2026-12-29",
+    "observaciones": "ES OBLIGATORIO PARA SU TENENCIA, POSEER O TRAMITAR LICENCIA DE ANIMALES POTENCIALMENTE PELIGROSOS. MAS INFORMACION: ORDENANZA MUNICIPAL PROTECCIÓN, BIENESTAR Y TENENCIA RESPONSABLE DE ANIMALES. BOP Nº 53 DE 5 DE MARZO DE 2020. ART. 19. LABORATORIO MUNICIPAL TELF: 955473343.",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/526abab5a8a49a90360d3a4dc75c9c44_min.png",
     "estado": "adoptado"
   },
   {
@@ -1075,6 +1047,20 @@
     "fecha": "2026-12-28",
     "observaciones": "",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/720b3ba7be962b8733aea081cd61fc48_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_977_adoptado",
+    "referencia": "2026/977",
+    "nombre": "Ref: 2026/977",
+    "especie": "Perro",
+    "raza": "Cruzado App",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-12-28",
+    "observaciones": "Edad: 2 MESES | PERRO CACHORRO MACHO CRUZADO PPP",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/305be5000309de3c64acdc876dd1d000_min.png",
     "estado": "adoptado"
   },
   {
@@ -1176,20 +1162,6 @@
     "estado": "adoptado"
   },
   {
-    "id": "sevilla_2026_932_adoptado",
-    "referencia": "2026/932",
-    "nombre": "Ref: 2026/932",
-    "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-12-04",
-    "observaciones": "PERRO MESTIZO MACHO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/979321d1cac1f46b21fe5bcbc3bc9c99_min.png",
-    "estado": "adoptado"
-  },
-  {
     "id": "sevilla_2026_612_adoptado",
     "referencia": "2026/612",
     "nombre": "Ref: 2026/612",
@@ -1201,6 +1173,20 @@
     "fecha": "2026-12-04",
     "observaciones": "PERRO HEMBRA PITBULL",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/399db744f3e05740d81cb67d16b258e3_min.png",
+    "estado": "adoptado"
+  },
+  {
+    "id": "sevilla_2026_932_adoptado",
+    "referencia": "2026/932",
+    "nombre": "Ref: 2026/932",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-12-04",
+    "observaciones": "PERRO MESTIZO MACHO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/979321d1cac1f46b21fe5bcbc3bc9c99_min.png",
     "estado": "adoptado"
   },
   {
