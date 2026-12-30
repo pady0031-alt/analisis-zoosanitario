@@ -3120,19 +3120,5 @@
     "observaciones": "PERRO HEMBRA 1",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/73c836f1b5e7670189a3c8b432683250_min.png",
     "estado": "adoptado"
-  },
-  {
-    "id": "sevilla_2023_3427_adoptado",
-    "referencia": "2023/3427",
-    "nombre": "Animal 2023/3427",
-    "especie": "Perro",
-    "raza": "Cruzado",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-06-30",
-    "observaciones": "",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/afee90bd3558e98c2e38146db2dce44d_min.png",
-    "estado": "adoptado"
   }
 ]
