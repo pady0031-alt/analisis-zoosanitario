@@ -28,20 +28,6 @@
     "estado": "perdido"
   },
   {
-    "id": "sevilla_2026_1003_perdido",
-    "referencia": "2026/1003",
-    "nombre": "Ref: 2026/1003",
-    "especie": "Gato",
-    "raza": "Comun",
-    "sexo": "Desconocido",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-12-21",
-    "observaciones": "GATO COLOR NARANJA",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/7a16805b9785eb76f3b2ddd82cc4b3dc_min.png",
-    "estado": "perdido"
-  },
-  {
     "id": "sevilla_2026_1001_perdido",
     "referencia": "2026/1001",
     "nombre": "Ref: 2026/1001",
@@ -53,20 +39,6 @@
     "fecha": "2026-12-21",
     "observaciones": "PERRO HEMBRA CRUCE DE AMERICAN BULLY",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/52a879adf766567f6631d60bd230703c_min.png",
-    "estado": "perdido"
-  },
-  {
-    "id": "sevilla_2026_996_perdido",
-    "referencia": "2026/996",
-    "nombre": "Ref: 2026/996",
-    "especie": "Gato",
-    "raza": "Comun",
-    "sexo": "Macho",
-    "color": "Atigrado",
-    "chip": "",
-    "fecha": "2026-12-16",
-    "observaciones": "GATO MACHO GRIS ATIGRADO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/3804291b625f09a7a6fdb03536884380_min.png",
     "estado": "perdido"
   },
   {
@@ -112,20 +84,6 @@
     "estado": "perdido"
   },
   {
-    "id": "sevilla_2026_810_perdido",
-    "referencia": "2026/810",
-    "nombre": "Ref: 2026/810",
-    "especie": "Perro",
-    "raza": "Mestizo",
-    "sexo": "Hembra",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-10-13",
-    "observaciones": "PERRO MESTIZO HEMBRA",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/bbc568ebf7db7672b3c44dca315650d6_min.png",
-    "estado": "perdido"
-  },
-  {
     "id": "sevilla_2026_806_perdido",
     "referencia": "2026/806",
     "nombre": "Ref: 2026/806",
@@ -137,6 +95,20 @@
     "fecha": "2026-10-13",
     "observaciones": "PERRO MACHO",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/7bcc4ed7a6f9f213acb60877fd84c6a6_min.png",
+    "estado": "perdido"
+  },
+  {
+    "id": "sevilla_2026_810_perdido",
+    "referencia": "2026/810",
+    "nombre": "Ref: 2026/810",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "sexo": "Hembra",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-10-13",
+    "observaciones": "PERRO MESTIZO HEMBRA",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/bbc568ebf7db7672b3c44dca315650d6_min.png",
     "estado": "perdido"
   },
   {
@@ -292,20 +264,6 @@
     "observaciones": "EQUIPO DE RESCATE ANIMAL DEL AYUNTAMIENTO RECOGE ANIMAL CON CHIP. SE HA CONTACTADO CON EL PROPIETARIO PARA QUE PASE A RECOGERLO",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/f3ffd2981f024a5071d004b4445105db_min.png",
     "estado": "perdido"
-  },
-  {
-    "id": "sevilla_2023_47_adoptable",
-    "referencia": "2023/47",
-    "nombre": "Animal 2023/47",
-    "especie": "Perro",
-    "raza": "Pastor Belga Malinois",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2023-01-09",
-    "observaciones": "",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/73396bb3e7a377d245f546a95bba579e_min.png",
-    "estado": "adoptable"
   },
   {
     "id": "sevilla_2023_538_adoptable",
@@ -840,20 +798,6 @@
     "estado": "adoptable"
   },
   {
-    "id": "sevilla_2026_62_adoptable",
-    "referencia": "2026/62",
-    "nombre": "Ref: 2026/62",
-    "especie": "Perro",
-    "raza": "Cruzado",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-02-04",
-    "observaciones": "EQUIPO DE RESCATE ANIMAL DEL AYUNTAMIENTO AUXILIA ANIMAL ABANDONADO/PERDIDO. CRUCE DE PASTOR ALEMÁN. APARENTE BUEN ESTADO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/f45c02d2321047edd1df7fb08dbe76c0_min.png",
-    "estado": "adoptable"
-  },
-  {
     "id": "sevilla_2026_78_adoptable",
     "referencia": "2026/78",
     "nombre": "Animal 2026/78",
@@ -966,20 +910,6 @@
     "estado": "adoptable"
   },
   {
-    "id": "sevilla_2026_969_adoptable",
-    "referencia": "2026/969",
-    "nombre": "Ref: 2026/969",
-    "especie": "Perro",
-    "raza": "Pastor Belga Malinois",
-    "sexo": "Macho",
-    "color": "",
-    "chip": "",
-    "fecha": "2026-12-03",
-    "observaciones": "PERRO MACHO",
-    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/f5b78e934b41be5f188f235c11fd3517_min.png",
-    "estado": "adoptable"
-  },
-  {
     "id": "sevilla_2026_968_adoptable",
     "referencia": "2026/968",
     "nombre": "Ref: 2026/968",
@@ -1020,6 +950,20 @@
     "observaciones": "PERRO HEMBRA PITBULL",
     "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/78a6517fcd114a61bd847f335d82b155_min.png",
     "estado": "adoptable"
+  },
+  {
+    "id": "sevilla_2026_62_adoptado",
+    "referencia": "2026/62",
+    "nombre": "Ref: 2026/62",
+    "especie": "Perro",
+    "raza": "Cruzado",
+    "sexo": "Macho",
+    "color": "",
+    "chip": "",
+    "fecha": "2026-12-30",
+    "observaciones": "EQUIPO DE RESCATE ANIMAL DEL AYUNTAMIENTO AUXILIA ANIMAL ABANDONADO/PERDIDO. CRUCE DE PASTOR ALEMÁN. APARENTE BUEN ESTADO",
+    "fotoUrl": "https://www.sevilla.org/ConsultasWeb/Docs/f45c02d2321047edd1df7fb08dbe76c0_min.png",
+    "estado": "adoptado"
   },
   {
     "id": "sevilla_2023_112_adoptado",
